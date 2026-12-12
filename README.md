@@ -22,7 +22,7 @@ Includes:
 Reverses the order of characters in a message (the simplest form of "encryption").
 
 
-##2. Caesar Cipher
+## 2. Caesar Cipher
 
 A classic substitution cipher where each letter is shifted by a fixed key.
 
@@ -34,6 +34,6 @@ The program will ask you for:
     The key (1-25)
     Whether you want to encrypt (e) or decrypt (d)
 
-##3. Caesar Cipher Hacker
+## 3. Caesar Cipher Hacker
 
 Tries all possible keys to decrypt a message encrypted with the Caesar Cipher.
